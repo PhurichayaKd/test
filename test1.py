@@ -1,13 +1,16 @@
-def summarize(scores):
-    return {
-        "total": len(scores),
-        "average": sum(scores) / len(scores),
-        "highest": max(scores),
-        "lowest": min(scores)
-    }
+def Num(Score):
 
-students = [75, 88, 92, 60, 71]
-result = summarize(students)
+    if Score >= 90:
+        print("เกรดที่ได้ คือ A")
+    elif Score >= 80:
+        print("เกรดที่ได้ คือ B")
+    elif Score >= 70:
+        print("เกรดที่ได้ คือ C")
+    elif Score >= 60:
+        print("เกรดที่ได้ คือ D")
+    else:
+        print("เกรดที่ได้ คือ F")
 
-for key, value in result.items():
-    print(f"{key}: {value}")
+print("Enter your score: ")
+Score = int(input())
+Num(Score)
